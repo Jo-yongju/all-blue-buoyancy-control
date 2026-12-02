@@ -6,6 +6,8 @@ ALL Blue는 팀에서 만든 수중로봇이다. 나는 로봇 앞뒤에 달린 
 
 <img src="assets/syringe-module-layout.png" width="720" alt="바닥판 양 끝에 마주 보고 배치한 주사기 모듈의 CAD 조립도">
 
+[▶ ALL Blue 부력 제어 모듈 구동 영상](https://youtu.be/3So8iesYv0c)
+
 각 모듈에는 주사기 2개와 DC 모터 1개가 들어간다. 모터가 기어를 돌리면 나사봉이 피스톤을 밀거나 당긴다. 모듈마다 슬라이더 센서를 한쪽 나사봉에 연결해 이동 거리를 읽었다.
 
 ## 피스톤 위치를 잡는 과정
